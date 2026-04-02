@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find 'C:\\\\Users\\\\lys0119\\\\OneDrive - neungyule.com\\\\바탕 화면\\\\twin_project\\\\frontend\\\\src' -type f -name *.vue -o -name *.ts -o -name *.tsx -o -name *.jsx)",
+      "Bash(find 'C:\\\\Users\\\\lys0119\\\\OneDrive - neungyule.com\\\\바탕 화면\\\\twin_project\\\\frontend\\\\src' -type f \\\\\\(-name *.vue -o -name *.ts -o -name *.tsx -o -name *.jsx -o -name *.js \\\\\\))"
+    ]
+  }
+}

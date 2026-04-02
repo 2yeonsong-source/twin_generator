@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: twin-generator-api
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: CORS_ORIGINS
+        sync: false          # Render 대시보드에서 직접 입력 (Vercel URL 확정 후)
+      - key: ANTHROPIC_API_KEY
+        sync: false          # 선택: 서버에 키를 고정할 경우
+      - key: OPENAI_API_KEY
+        sync: false          # 선택
+    healthCheckPath: /health

@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+.mypy_cache/
+.pytest_cache/
+
+# 환경변수 (절대 커밋 금지)
+.env
+.env.*
+!.env.example
+
+# 데이터베이스 (서버에서 자동 생성됨)
+*.db
+*.sqlite
+*.sqlite3
+
+# 가상환경
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.sw?
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 프론트엔드 빌드 결과물
+frontend/dist/
+frontend/node_modules/
+
+# 업로드 임시 파일
+uploads/
+*.xlsx.tmp

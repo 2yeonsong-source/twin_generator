@@ -1,0 +1,432 @@
+{
+  "grades": [
+    {
+      "grade": "중1",
+      "overview": "초급 어휘와 간단한 문장: 기본 동사(be, do)와 일반동사의 현재·과거 시제, 진행형, will/be going to, 조동사 can/may/must/should 등. to부정사와 동명사를 소개. 문장 구조는 단순 주어-동사-목적어 패턴이며 한두 절로 구성된다.",
+      "topics": [
+        {
+          "topic": "be동사",
+          "scope": "현재/과거, 부정·의문",
+          "key_verbs": "[기능] be(am/is/are/was/were)",
+          "difficulty": "초급(core 기능어)",
+          "signals": "이해→적용(부정/의문 변환) / 시그널: be-도치(Is he…?)"
+        },
+        {
+          "topic": "일반동사·do-support",
+          "scope": "현재/과거, 부정·의문(do/does/did), 3인칭 단수 -s",
+          "key_verbs": "[기능] do / [기초] go, come, play, study, like, want",
+          "difficulty": "초급(core 동사)",
+          "signals": "이해→적용→기초 생산 / 시그널: Do/Does/Did + V, 3ps -s"
+        },
+        {
+          "topic": "시제 기초",
+          "scope": "현재/과거, 진행형(be+V-ing), 미래: will / be going to",
+          "key_verbs": "[기능] be, will / [기초] study, watch, meet, visit",
+          "difficulty": "초급(core + 시간부사)",
+          "signals": "이해→적용 / 시그널: be+V-ing, will+V, be going to+V"
+        },
+        {
+          "topic": "조동사 기초",
+          "scope": "can/may, must/have to/should",
+          "key_verbs": "[조동] can, may, must, have to, should",
+          "difficulty": "초급(기능어)",
+          "signals": "이해→적용 / 시그널: modal+동사원형, must vs have to"
+        },
+        {
+          "topic": "문장 형식·동사 유형(기초)",
+          "scope": "감각동사+형용사, SVOO, SVOC(기초)",
+          "key_verbs": "[연결] look/feel/sound/seem + adj\n[4형식] give/show/send/buy\n[5형식] make/keep/call/find",
+          "difficulty": "중급(core지만 구조 난도↑)",
+          "signals": "이해→적용 / 시그널: O1+O2, O+C(Adj/N/toV)"
+        },
+        {
+          "topic": "명사·관사(기초)",
+          "scope": "셀수/셀수없음, a/an/the, There is/are",
+          "key_verbs": "[기능] be(There is/are), have",
+          "difficulty": "초급(core)",
+          "signals": "이해→적용 / 시그널: a/an 선택, 단·복수, There is/are"
+        },
+        {
+          "topic": "대명사(기초)",
+          "scope": "인칭/재귀, this/that/it, one/some/any",
+          "key_verbs": "[기능] be, do / [구문] help + 재귀",
+          "difficulty": "초급(core)",
+          "signals": "이해→적용 / 시그널: myself/yourself, it(지시)"
+        },
+        {
+          "topic": "형용사·부사·비교(기초)",
+          "scope": "형용사/부사, 비교급·최상급",
+          "key_verbs": "[연결] be/seem + adj / [수식] run/speak + adv",
+          "difficulty": "중급(불규칙·어순)",
+          "signals": "이해→적용→기초 생산 / 시그널: -er/-est, more/most, than"
+        },
+        {
+          "topic": "to부정사·동명사(입문)",
+          "scope": "to부정사(명사/형용사/부사), 동명사 역할",
+          "key_verbs": "[toV] want/need/hope/plan/decide\n[V-ing] like/love/enjoy",
+          "difficulty": "중급(준동사 개념)",
+          "signals": "이해→적용→기초 생산 / 시그널: to+V, V-ing가 명사 자리"
+        },
+        {
+          "topic": "전치사(기초)",
+          "scope": "장소/시간/기타 전치사",
+          "key_verbs": "go/come/arrive/stay + prep",
+          "difficulty": "초급(core)",
+          "signals": "이해→적용 / 시그널: in/on/at + 시간·장소"
+        },
+        {
+          "topic": "접속사·문장종류(기초)",
+          "scope": "and/but/or/so, when/before/after/until, because/if/that, 부가·부정의문, 명령/감탄",
+          "key_verbs": "[절유도] because/if/that + think/say/know (기초)",
+          "difficulty": "초급~중급(절 도입)",
+          "signals": "이해→적용 / 시그널: because/if/that, wh-fronting, tag question"
+        },
+        {
+          "topic": "수동태(선행)",
+          "scope": "be+V-ed 기본(능동↔수동 전환)",
+          "key_verbs": "[기능] be + p.p. / [타동] make/build/write/call",
+          "difficulty": "중급(전환 기술)",
+          "signals": "적용 중심 / 시그널: be+p.p., by+행위자"
+        }
+      ]
+    },
+    {
+      "grade": "중2",
+      "overview": "초·중급 어휘: 현재완료와 수동태, 관계사, 가정법, 분사구문 도입. had better, used to 등 조동사 확장과 to부정사 too/enough, 의미상 주어를 포함한다. 두세 절을 결합한 문장이 늘어나며, 시간/이유/조건 접속사와 명사절이 등장한다.",
+      "topics": [
+        {
+          "topic": "문장 주요 형식(확장)",
+          "scope": "SVC/SVOO + SVOC 목적격보어 종류",
+          "key_verbs": "make/keep/find/consider + O + C(Adj/N/toV)",
+          "difficulty": "중급",
+          "signals": "이해→적용 / 시그널: O+C 다양화, SVOC 패턴"
+        },
+        {
+          "topic": "시제(현재완료 도입)",
+          "scope": "현재/과거/미래/진행 + 현재완료(개념·형태·주요 의미)",
+          "key_verbs": "[기능] have/has + p.p.\n[경험/계속] live/know/work + since/for",
+          "difficulty": "중급",
+          "signals": "이해→적용 / 시그널: have/has+p.p., since/for/already/yet"
+        },
+        {
+          "topic": "조동사(표현 확장)",
+          "scope": "can/may/will, must/should + would like to / had better / used to",
+          "key_verbs": "[조동] will/would, can/may, must/should, had better, used to",
+          "difficulty": "중급",
+          "signals": "이해→적용 / 시그널: had better, used to, would like to"
+        },
+        {
+          "topic": "수동태(본격)",
+          "scope": "기본 이해 + 여러 형태 + 주의 수동태",
+          "key_verbs": "[기능] be+p.p. / [동사] invite/call/build/make",
+          "difficulty": "중급",
+          "signals": "적용 / 시그널: be+p.p., 수동태 시제 변형"
+        },
+        {
+          "topic": "to부정사(심화)",
+          "scope": "명사/형용사/부사 + 의미상 주어, too~to / enough to",
+          "key_verbs": "want/need/decide + toV\nask/tell + O + toV(확장)",
+          "difficulty": "중급",
+          "signals": "이해→적용→부분 생산 / 시그널: for+O+toV, too~to, enough to"
+        },
+        {
+          "topic": "동명사(선택 규칙)",
+          "scope": "동명사 역할 + 동명사 vs to부정사",
+          "key_verbs": "enjoy/finish/avoid + V-ing\ndecide/plan + toV(대비)",
+          "difficulty": "중급~고급",
+          "signals": "이해→적용 / 시그널: V+V-ing 고정군, 전치사+V-ing"
+        },
+        {
+          "topic": "분사(도입~초기 분사구문)",
+          "scope": "현재/과거분사 + 분사구문(입문)",
+          "key_verbs": "[수식] broken/flying\n[구문] (While) V-ing (초기)",
+          "difficulty": "고급(중등 상)",
+          "signals": "이해→적용 / 시그널: N+V-ed/V-ing 수식, 문두 V-ing(분사구문)"
+        },
+        {
+          "topic": "대명사(부정대명사)",
+          "scope": "부정대명사, 재귀대명사",
+          "key_verbs": "each/all/both/some/any + 수일치",
+          "difficulty": "중급",
+          "signals": "이해→적용 / 시그널: each/every 단수 취급"
+        },
+        {
+          "topic": "비교 표현(확장)",
+          "scope": "원급/비교급/최상급 + 비교 표현(구문)",
+          "key_verbs": "be/get + 비교급, as~as",
+          "difficulty": "중급",
+          "signals": "이해→적용 / 시그널: as~as, 비교급+than, 비교 표현 구문"
+        },
+        {
+          "topic": "접속사(절 확장)",
+          "scope": "시간/이유/결과 + 조건/양보 + 명사절 접속사",
+          "key_verbs": "think/say/know + that절, if/whether",
+          "difficulty": "중급~고급",
+          "signals": "이해→적용 / 시그널: 종속접속사+절, that/whether/if(명사절)"
+        },
+        {
+          "topic": "관계사(도입)",
+          "scope": "관계대명사 who/which/that, whom, whose, what + 관계부사(입문) + 생략",
+          "key_verbs": "(절 내부 동사 일반) + 관계절 삽입",
+          "difficulty": "고급(절 삽입)",
+          "signals": "이해→적용 / 시그널: N + who/which/that + V, 관계대명사 생략"
+        },
+        {
+          "topic": "가정법·일치·화법(도입)",
+          "scope": "가정법 과거/과거완료, I wish/as if + 시제의 일치, 화법",
+          "key_verbs": "say/tell/ask + 간접화법(도입), wish/as if",
+          "difficulty": "고급",
+          "signals": "적용 중심 / 시그널: If I were…, I wish…, said/told + backshift"
+        }
+      ]
+    },
+    {
+      "grade": "중3",
+      "overview": "중급~고급 어휘: 과거완료와 미래완료, modal+have p.p., 4·5형식 수동, 복합관계사, 간접의문문, 특수구문(도치·강조·생략 등). 분사구문, 의미상 주어, to부정사와 동명사의 심화가 포함되며, 문장이 더 길고 복잡해진다.",
+      "topics": [
+        {
+          "topic": "완료 시제(심화)",
+          "scope": "현재완료 + 과거완료/미래완료",
+          "key_verbs": "have/has/had + p.p., will have + p.p.",
+          "difficulty": "고급",
+          "signals": "이해→적용 / 시그널: had p.p.(by the time), will have p.p.(by+미래)"
+        },
+        {
+          "topic": "조동사(심화)",
+          "scope": "had better/ought to/used to + 조동사+have v-ed",
+          "key_verbs": "must/should/may + have p.p.",
+          "difficulty": "고급",
+          "signals": "이해→적용 / 시그널: must have p.p., should have p.p."
+        },
+        {
+          "topic": "수동태(심화)",
+          "scope": "4·5형식 수동, 주의 수동태",
+          "key_verbs": "be+p.p. + (SVOO/SVOC) / be made to V",
+          "difficulty": "고급",
+          "signals": "적용 / 시그널: be given, be made to V, 수동태 예외"
+        },
+        {
+          "topic": "to부정사(심화)",
+          "scope": "의미상 주어, 시제·태, 목적격보어, 독립부정사",
+          "key_verbs": "expect/want/ask/tell + O + toV\nseem/appear + toV",
+          "difficulty": "고급",
+          "signals": "이해→적용 / 시그널: to have p.p.(완료부정사), to be p.p.(수동부정사), for+O+toV"
+        },
+        {
+          "topic": "동명사(심화)",
+          "scope": "주어/목적어/보어 역할 + 주요 표현",
+          "key_verbs": "suggest/avoid/keep + V-ing",
+          "difficulty": "고급",
+          "signals": "적용 / 시그널: 전치사+V-ing, 특정 동사+V-ing"
+        },
+        {
+          "topic": "분사·분사구문(심화)",
+          "scope": "분사의 보어, 여러 가지 분사구문",
+          "key_verbs": "Having p.p., being p.p.",
+          "difficulty": "고급",
+          "signals": "이해→적용 / 시그널: 문두 V-ing, Having p.p., 분사구문 논리관계"
+        },
+        {
+          "topic": "비교(심화)",
+          "scope": "여러 비교구문(확장)",
+          "key_verbs": "as~as, the 비교급…, make+O+adj-er",
+          "difficulty": "중급~고급",
+          "signals": "적용 / 시그널: the 비교급…, no/less than 등"
+        },
+        {
+          "topic": "접속사·간접의문(심화)",
+          "scope": "종속접속사, 짝접속사 + 간접의문문",
+          "key_verbs": "wonder/ask/know + wh-/if절",
+          "difficulty": "고급",
+          "signals": "적용 / 시그널: I wonder where S V(평서어순), whether/if"
+        },
+        {
+          "topic": "관계사(심화)",
+          "scope": "관계대명사/부사 주의 + 복합관계사",
+          "key_verbs": "whoever/whatever/whichever + V",
+          "difficulty": "고급",
+          "signals": "적용 / 시그널: whoever/whatever, 관계절 생략·전치사"
+        },
+        {
+          "topic": "가정법(심화)",
+          "scope": "혼합가정법, It's time, I wish/as if, 주의 가정법",
+          "key_verbs": "wish/as if, would have p.p.",
+          "difficulty": "고급",
+          "signals": "적용 / 시그널: If+had p.p. / would have p.p., 혼합(과거+현재 결과)"
+        },
+        {
+          "topic": "일치·화법(심화)",
+          "scope": "수의 일치, 시제의 일치, 화법",
+          "key_verbs": "say/tell/ask/report + 절",
+          "difficulty": "고급",
+          "signals": "적용 / 시그널: backshift, 주어-동사 거리↑(삽입)"
+        },
+        {
+          "topic": "특수구문(중등 상위)",
+          "scope": "강조/부정/병렬, 도치/생략/동격",
+          "key_verbs": "do(강조/대동사), not only…, never…",
+          "difficulty": "고급",
+          "signals": "적용 / 시그널: Not only/Only/Never + 도치, It is ~ that(강조)"
+        }
+      ]
+    },
+    {
+      "grade": "고1",
+      "overview": "고급 어휘와 복잡한 문장: 중등 범위를 기출 문장 분석 단위로 재구성한다. 진행/완료 수동, 준동사 시제·태, if 생략 도치, 완료부정사 등. 한 문장 안에서 여러 문법 요소를 분석하는 데 초점이 있으며, 주어-동사의 수일치와 복잡한 구조의 이해를 요구한다.",
+      "topics": [
+        {
+          "topic": "문장 기본 구조(고등형)",
+          "scope": "SV/SVC/SVO/SVOO/SVOC + 주의 문형동사",
+          "key_verbs": "consider/find/keep/make + O+C, give/show + O1+O2",
+          "difficulty": "중급~고급",
+          "signals": "이해→적용 / 시그널: 문형동사(주의) + 긴 수식구"
+        },
+        {
+          "topic": "시제·상(고등형)",
+          "scope": "현재/과거/미래, 현재완료, 과거·미래완료, 진행",
+          "key_verbs": "have/had/will have + p.p., have been V-ing",
+          "difficulty": "고급",
+          "signals": "적용 / 시그널: 완료/진행 결합, by+시점"
+        },
+        {
+          "topic": "동사의 태(고등형)",
+          "scope": "진행/완료 수동, SVOO/SVOC 수동",
+          "key_verbs": "be being p.p., have been p.p., be made to V",
+          "difficulty": "고급",
+          "signals": "적용 / 시그널: 진행/완료 수동, SVOC 수동(be made to)"
+        },
+        {
+          "topic": "조동사 의미(고등형)",
+          "scope": "가능/의무를 넘어 추측/논리, modal+have p.p., 대동사 do",
+          "key_verbs": "must/may/could + have p.p., do(강조/대동사)",
+          "difficulty": "고급",
+          "signals": "적용 / 시그널: must have p.p.(과거추측), do 대동사"
+        },
+        {
+          "topic": "가정법(고등형)",
+          "scope": "혼합, if 생략 도치, I wish/as if, 가정법 유발표현",
+          "key_verbs": "Had I…, would have p.p., wish/as if",
+          "difficulty": "고급",
+          "signals": "적용 / 시그널: Had I p.p.(도치), would have p.p."
+        },
+        {
+          "topic": "부정사(고등형)",
+          "scope": "진주어/진목적어, 의문사+to, 목적격보어, 완료/수동 부정사",
+          "key_verbs": "It ~ toV, ask/tell/expect + O + toV, seem + toV",
+          "difficulty": "고급",
+          "signals": "적용→부분 생산 / 시그널: It is ~ toV, to have p.p., to be p.p."
+        },
+        {
+          "topic": "동명사(고등형)",
+          "scope": "전치사 목적어, 주요 표현(고정), 동명사/부정사 선택",
+          "key_verbs": "suggest/avoid + V-ing, be used to + V-ing",
+          "difficulty": "고급",
+          "signals": "적용 / 시그널: prep+V-ing, be used to V-ing"
+        },
+        {
+          "topic": "분사·분사구문(전환기)",
+          "scope": "감정분사, 완료/수동 분사구문, with+명사+분사",
+          "key_verbs": "Having p.p., with+N+pp/ing",
+          "difficulty": "고급",
+          "signals": "적용 / 시그널: Having p.p., with+N+pp"
+        }
+      ]
+    },
+    {
+      "grade": "고2",
+      "overview": "고급 어휘와 구조 압축: 절 중첩(명사절·관계절)과 화법 전환 체계화, 관계사 심화(콤마 관계절, 전치사+관계사), 준동사 통합. 문장 압축과 삽입 구조가 늘어나며 오류 탐지가 중요하다.",
+      "topics": [
+        {
+          "topic": "분사구문(고난도)",
+          "scope": "완료/수동/관용 분사구문, with+명사+분사",
+          "key_verbs": "Having p.p., being p.p., with+N+pp",
+          "difficulty": "고급",
+          "signals": "적용 / 시그널: Having p.p., being p.p., with 구조"
+        },
+        {
+          "topic": "준동사(통합)",
+          "scope": "준동사 완료/수동, 수식받는 주어-동사 수일치",
+          "key_verbs": "for+O+toV, 의미상 주어, having p.p.",
+          "difficulty": "고급",
+          "signals": "적용 / 시그널: non-finite 완료/수동, 수식구로 주어-동사 거리↑"
+        },
+        {
+          "topic": "접속사·명사절/부사절·화법",
+          "scope": "that/whether/if/의문사 명사절, 시간·조건절 시제, 화법전환",
+          "key_verbs": "say/tell/ask + 절, know/wonder + wh-절",
+          "difficulty": "고급",
+          "signals": "적용 / 시그널: 간접의문(평서어순), 시간/조건절 현재시제 규칙"
+        },
+        {
+          "topic": "관계사(심화)",
+          "scope": "전치사+관계사, 콤마 관계절, 복합관계사, 관계절 수일치",
+          "key_verbs": "(절 내부 일반동사) + 삽입구조",
+          "difficulty": "고급",
+          "signals": "적용 / 시그널: , who…, for which, whoever, 관계절-수일치"
+        },
+        {
+          "topic": "비교(고등형 확장)",
+          "scope": "최상급 의미의 원급/비교급 표현 등",
+          "key_verbs": "far more, no less than(패턴)",
+          "difficulty": "중급~고급",
+          "signals": "적용 / 시그널: 최상급 대체 표현, 비교구문 치환"
+        },
+        {
+          "topic": "품사·주의 부사(시험화)",
+          "scope": "부정대명사/수일치 예외, 주요 부사(부정어구 도치 트리거)",
+          "key_verbs": "hardly/scarcely/rarely(도치 트리거), each/every(수일치)",
+          "difficulty": "고급",
+          "signals": "적용 / 시그널: 부정어구(도치), each of + 단수"
+        }
+      ]
+    },
+    {
+      "grade": "고3",
+      "overview": "최고급 어휘와 수능형 특수구문: 강조(It is ~ that, do 강조), 도치(Never/Only/Not only 도치), 생략, 동격·삽입, 이중부정 및 어법 포인트 운영을 종합한다. 여러 절과 구가 중첩된 긴 문장을 분석하고 오류를 찾아내는 훈련을 한다.",
+      "topics": [
+        {
+          "topic": "강조",
+          "scope": "It is ~ that, do 강조",
+          "key_verbs": "do(강조/대동사), be",
+          "difficulty": "고급",
+          "signals": "적용 / 시그널: It is/was ~ that, do+V"
+        },
+        {
+          "topic": "도치",
+          "scope": "부정어구/장소·방향/보어/so·neither 도치",
+          "key_verbs": "be/조동사 도치",
+          "difficulty": "고급",
+          "signals": "적용 / 시그널: Never/Only/Not only + 도치, So + be + S"
+        },
+        {
+          "topic": "생략",
+          "scope": "비교·대동사·관용 생략",
+          "key_verbs": "do(대동사), be",
+          "difficulty": "고급",
+          "signals": "적용 / 시그널: so/neither+do/be, do so"
+        },
+        {
+          "topic": "동격·삽입",
+          "scope": "동격 that절/명사구, 삽입구(정보 추가)",
+          "key_verbs": "say/think(삽입절), be",
+          "difficulty": "고급",
+          "signals": "적용 / 시그널: apposition(N, that S V), 삽입(, ,)로 주어-동사 거리↑"
+        },
+        {
+          "topic": "부정(특수구문)",
+          "scope": "이중부정/부분부정, not~until, no sooner~than 등",
+          "key_verbs": "be/have(도치 결합), hardly/scarcely",
+          "difficulty": "고급",
+          "signals": "적용 / 시그널: No sooner/Hardly+도치, not~until"
+        },
+        {
+          "topic": "어법 포인트 운영(종합)",
+          "scope": "강조/도치/생략/부정/삽입 + 수능형 어법",
+          "key_verbs": "전 영역 종합",
+          "difficulty": "고급",
+          "signals": "적용(정답화) / 시그널: 트리거→구조복원→오류설명 3단계"
+        }
+      ]
+    }
+  ]
+}
